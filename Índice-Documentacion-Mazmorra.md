@@ -1,4 +1,3 @@
-# Documentación del juego de la Mazmorra de David
 Los puntos que trataremos son los siguientes:
 1. Requisitos hardware y software.
 2. Guía de instalación del software necesario para ejecutar la aplicación.
