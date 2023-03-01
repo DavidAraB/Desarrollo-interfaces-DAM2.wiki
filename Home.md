@@ -1,3 +1,4 @@
+# Índice de la documentacion de la Mazmorra
 Los puntos que trataremos son los siguientes:
 1. Requisitos hardware y software.
 2. Guía de instalación del software necesario para ejecutar la aplicación.
