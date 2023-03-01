@@ -1,3 +1,3 @@
-1. Para instalar el Visual Studio Code nos dirigiremos al siguiente [enlace](https://code.visualstudio.com/download), descargará el instalador para su Sistema Operativo y seguirá los pasos que indique el instalador.
-2. El siguiente paso es instalar Miniconda los dos sirven por igual, acudiremos al siguiente [enlace](https://docs.conda.io/en/latest/miniconda.html) , descargaremos el instalador para nuestro Sistema Operativo y seguiremos los pasos del instalador.
-3. Abriremos el Miniconda Prompt y ejecutaremos el comando "pip3 install PyQt6"
+1. Para instalar el Visual Studio Code nos dirigiremos al siguiente [enlace](https://code.visualstudio.com/download), descargará el instalador para su Sistema Operativo, abrir el instalador y seguir los pasos que indique el instalador.
+2. El siguiente paso es instalar Miniconda los dos sirven por igual, acudiremos al siguiente [enlace](https://docs.conda.io/en/latest/miniconda.html) , descargará el instalador para su Sistema Operativo y seguirá los pasos del instalador.
+3. Abrirá el Miniconda Prompt y ejecutá el comando "pip3 install PyQt6"
