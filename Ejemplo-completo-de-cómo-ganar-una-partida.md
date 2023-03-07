@@ -1,5 +1,5 @@
-## Para ganar una partida se tendrán que seguir los siguientes pasos:
-1. Se pulsará el botón de Jugar, este arrancará el juego y lo situara en la Sala central
+## Para ganar una partida se tienen que seguir los siguientes pasos:
+1. Se pulsa el botón de Jugar, este arranca el juego y lo sitúa en la Sala central
 
 ![mazmorraJugar](https://user-images.githubusercontent.com/95350149/222210282-abab4d80-0571-4e63-9c50-4268a301467a.png)
 
