@@ -1,0 +1,3 @@
+Requisitos:
+* Software: El software necesario para ejecutar la mazmorra es un entorno en Python, en este caso, se ha utilizado el Visual Studio Code y Miniconda, en puntos posteriores veremos como instalarlo en el caso de que no los tenga ya en el equipo
+* Hardware: El hardware con el que se ha testeado la aplicación tiene: Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz   3.40 GHz, 16,0 GB de memoria RAM y Windows 10
