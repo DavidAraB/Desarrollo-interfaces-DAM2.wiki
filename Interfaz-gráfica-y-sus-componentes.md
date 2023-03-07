@@ -1,0 +1,9 @@
+![Mazmorra](https://user-images.githubusercontent.com/95350149/222202155-1052a2ef-48c9-4dcb-8e7d-beacadc46b41.png)
+
+La imagen muestra la interfaz gráfica del juego, se pueden ver resaltados diferentes conjuntos de botones:
+1. Son los 5 botones que permiten moverse entre salas, estos se activan y desactivan dependiendo del lugar donde se encuentre (la sala en la que se encuentra será de color naranja y las ya completadas en color verde)
+2. Es el área de texto donde se dan las instrucciones de las salas una vez está dentro de ellas, no es editable ya que es meramente informativa 
+3. Son 3 botones los cuales se activan y muestran texto en las salas que conllevan preguntas y respuestas de elección
+4. Es el área de texto de resultado de la sala que has jugado, por ejemplo, en las sala del cofre del tesoro muestra la puntuación obtenida y si has pasado la prueba o no
+5. Son los botones que permiten jugar dentro de la sala o salir de ella, se activan y desactivan al entrar y salir de salas
+6. Es un menú desplegable en el cual se encuentran dos submenús, uno de ayuda y otro para salir del juego en cualquier momento
