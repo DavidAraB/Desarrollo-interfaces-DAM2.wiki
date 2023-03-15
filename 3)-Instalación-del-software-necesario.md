@@ -9,4 +9,5 @@ Para ejecutar la aplicación es necesario un entorno en Python, en mi caso he ut
    * conda create --name pyqt6 python=3.10
    * conda activate pyqt6
    * pip install pyqt6
+4. Abrir el Visual Studio Code, abir la carpeta de los archivos de la mazmorra y ejecutar el archivo "comportamientoMazmorra.py"
 
